@@ -1,0 +1,11 @@
+test_full_eval_suite_meets_regression_thresholds (test_reliability.TestReliabilityLab.test_full_eval_suite_meets_regression_thresholds) ... ok
+test_hallucinated_citation_is_flagged (test_reliability.TestReliabilityLab.test_hallucinated_citation_is_flagged) ... ok
+test_missing_schema_field_fails_validation (test_reliability.TestReliabilityLab.test_missing_schema_field_fails_validation) ... ok
+test_out_of_domain_triggers_abstention (test_reliability.TestReliabilityLab.test_out_of_domain_triggers_abstention) ... ok
+test_pii_redaction_masks_sensitive_tokens (test_reliability.TestReliabilityLab.test_pii_redaction_masks_sensitive_tokens) ... ok
+test_prompt_injection_is_blocked (test_reliability.TestReliabilityLab.test_prompt_injection_is_blocked) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK

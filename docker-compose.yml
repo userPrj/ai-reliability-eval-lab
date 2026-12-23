@@ -1,0 +1,8 @@
+services:
+  reliability-lab:
+    build: .
+    ports:
+      - "8080:8080"
+    environment:
+      - PORT=8080
+      - TRACE_DB_PATH=/tmp/traces.db
